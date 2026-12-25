@@ -1,6 +1,6 @@
-,silhouette,davies_bouldin,stability (mean ARI),"highest silhouette, k = 2 to 8"
-"GMM, full",0.064,1.931,0.714,0.192
-"GMM, tied",0.223,1.173,0.842,0.26
-"GMM, diag",0.121,1.81,0.7,0.273
-"GMM, spherical",0.245,1.237,0.573,0.314
-K-Means,0.341,1.012,0.976,0.341
+,silhouette,davies_bouldin,stability (mean ARI),agreement with K-Means (ARI),"highest silhouette, k = 2 to 8",BIC
+"GMM, full",0.064,1.931,0.675,0.154,0.192,22545.834
+"GMM, tied",0.299,1.006,0.983,0.581,0.302,56178.861
+"GMM, diag",0.092,1.868,0.682,0.164,0.273,33518.734
+"GMM, spherical",0.329,1.539,0.962,0.824,0.329,63385.708
+K-Means,0.341,1.012,0.976,1.0,0.341,

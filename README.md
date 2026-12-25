@@ -17,13 +17,13 @@ Loyal high-value customers are **38.5% of the training customers and 85.9% of th
 
 ## K-Means against a Gaussian Mixture Model
 
-| Measure | K-Means | GMM |
+| Measure | K-Means | GMM (full covariance) |
 |---|---|---|
 | Silhouette, test customers | **0.341** | 0.064 |
 | Davies–Bouldin, test customers (lower is better) | **1.012** | 1.931 |
 | Stability over 20 bootstrap refits (mean ARI) | **0.976** | 0.714 |
 
-K-Means also wins without the return rate (0.310 against 0.160) and with R, F and M only (0.357 against 0.099). Simpler GMM covariance types come closer (best test silhouette 0.245 at k = 4), but none reaches K-Means.
+K-Means also wins without the return rate (0.310 against 0.160) and with R, F and M only (0.357 against 0.099). The gap depends on the shape of the GMM clusters: with round clusters and the same 10 starts as K-Means, a GMM comes close (test silhouette 0.329) and finds almost the same groups. K-Means is kept as the simpler model.
 
 ## Do the segments hold up later?
 
