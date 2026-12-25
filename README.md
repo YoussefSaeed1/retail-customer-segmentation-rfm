@@ -25,6 +25,8 @@ Loyal high-value customers are **38.5% of the training customers and 85.9% of th
 
 K-Means also wins without the return rate (0.310 against 0.160) and with R, F and M only (0.357 against 0.099). The gap depends on the shape of the GMM clusters: with round clusters and the same 10 starts as K-Means, a GMM comes close (test silhouette 0.329) and finds almost the same groups. K-Means is kept as the simpler model.
 
+The choice does not depend on the test customers or on one split: K-Means also has the highest silhouette on the training customers alone (0.345, against 0.334 for the best GMM) and in ten other customer splits.
+
 ## Do the segments hold up later?
 
 The segments were built again on the data before 10 June 2011, then compared with what the same customers bought in the next six months.
@@ -36,7 +38,9 @@ The segments were built again on the data before 10 June 2011, then compared wit
 | High-return | 25 | 28.0% | 0.7% |
 | Lapsed | 239 | 24.3% | 2.7% |
 
-A simple RFM score separates who buys again even better (Cramér's V 0.505 against 0.426). The score is enough to rank customers; the segments describe what kind of customer each one is.
+The feature selection, repeated on the earlier data alone, gives the same six features.
+
+A simple RFM score is linked even more strongly to buying again (Cramér's V 0.505 against 0.426). The score is enough to rank customers; the segments describe what kind of customer each one is.
 
 ## Method
 
