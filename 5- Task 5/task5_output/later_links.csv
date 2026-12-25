@@ -1,0 +1,5 @@
+,data before 2011-06-10,data before 2011-09-10
+"K-Means, six features (selected)",0.426,0.427
+"GMM, six features",0.38,0.396
+"K-Means, R, F and M only",0.46,0.482
+"RFM score, four groups (no model)",0.505,0.513

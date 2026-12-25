@@ -1,0 +1,74 @@
+# Retail Customer Segmentation Using RFM Features
+
+Which customers should a retailer protect, develop or win back first?
+
+Loyal high-value customers are **38.5% of the training customers and 85.9% of their net spend**.
+
+![Share of customers and net spend by segment](report/segment_value.png)
+
+## Segments (K-Means, k = 4, 4,672 training customers)
+
+| Segment | Customers | Net spend | Median days since last purchase | Median invoices | Median spend | Action |
+|---|---|---|---|---|---|---|
+| Loyal high-value | 38.5% | 85.9% | 37 | 8 | £2,809 | Protect |
+| New | 29.8% | 7.8% | 58 | 2 | £509 | Win the next order |
+| Lapsed | 29.1% | 5.5% | 443 | 1 | £334 | Low-cost win-back |
+| High-return | 2.5% | 0.9% | 275 | 3 | £442 | Find out why goods come back |
+
+## K-Means against a Gaussian Mixture Model
+
+| Measure | K-Means | GMM |
+|---|---|---|
+| Silhouette, test customers | **0.341** | 0.064 |
+| Davies–Bouldin, test customers (lower is better) | **1.012** | 1.931 |
+| Stability over 20 bootstrap refits (mean ARI) | **0.976** | 0.714 |
+
+K-Means also wins without the return rate (0.310 against 0.160) and with R, F and M only (0.357 against 0.099). Simpler GMM covariance types come closer (best test silhouette 0.245 at k = 4), but none reaches K-Means.
+
+## Do the segments hold up later?
+
+The segments were built again on the data before 10 June 2011, then compared with what the same customers bought in the next six months.
+
+| Segment | Test customers | Bought again | Share of later net spend |
+|---|---|---|---|
+| Loyal high-value | 375 | 76.8% | 85.7% |
+| New | 332 | 46.1% | 10.9% |
+| High-return | 25 | 28.0% | 0.7% |
+| Lapsed | 239 | 24.3% | 2.7% |
+
+A simple RFM score separates who buys again even better (Cramér's V 0.505 against 0.426). The score is enough to rank customers; the segments describe what kind of customer each one is.
+
+## Method
+
+1. Split the customers 80/20 before any processing, by purchase-frequency band.
+2. Clean 1,067,371 lines with four fixed rules and subtract returns from spend.
+3. Reduce ten candidate features to six with a Spearman filter and VIF.
+4. Log-transform and scale on the training customers only, then fit both models.
+5. Compare quality, generalisation, stability and interpretability.
+6. Check the segments against the purchases of the next six months.
+
+## Files
+
+| Path | Content |
+|---|---|
+| `2- Task 2/Split Files` | Customer split |
+| `3- Task 3` | Cleaning and feature selection |
+| `4- Task 4` | K-Means and GMM |
+| `5- Task 5` | Model comparison and later purchases |
+| `report` | [Final report](report/Final_Report.pdf) and [presentation](report/Presentation.pdf) |
+
+## Run
+
+```
+pip install -r requirements.txt
+```
+
+Run the notebooks in order, from Task 2 to Task 5. The dataset is downloaded from UCI if no local copy is found.
+
+## Limits
+
+The segments were not tested in a real campaign, they overlap at their borders (a silhouette of 0.34 is a weak structure), and the data come from one UK retailer.
+
+## Data
+
+Chen, D. (2012). *Online Retail II*. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D. Licensed under CC BY 4.0.

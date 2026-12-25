@@ -1,0 +1,6 @@
+,K-Means,GMM,better
+Silhouette (test),0.341,0.064,K-Means
+Davies-Bouldin (test),1.012,1.931,K-Means
+Calinski-Harabasz (test),540.86,173.377,K-Means
+Silhouette gap (test - train),-0.004,0.007,similar
+Stability (mean ARI),0.976,0.714,K-Means

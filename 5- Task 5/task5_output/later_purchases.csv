@@ -1,0 +1,5 @@
+segment,customers - train,customers - test,bought again (%) - train,bought again (%) - test,share of later net spend (%) - train,share of later net spend (%) - test
+Lapsed,1023,239,25.6,24.3,3.7,2.7
+High-return,101,25,32.7,28.0,0.7,0.7
+New,1318,332,44.2,46.1,11.3,10.9
+Loyal high-value,1516,375,78.2,76.8,84.2,85.7

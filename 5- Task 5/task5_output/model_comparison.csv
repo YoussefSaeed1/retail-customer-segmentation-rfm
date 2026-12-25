@@ -1,0 +1,5 @@
+model,set,silhouette,davies_bouldin,calinski_harabasz
+K-Means,train,0.3448,1.0006,2224.5697
+K-Means,test,0.3405,1.0116,540.86
+GMM,train,0.0566,2.0739,621.7356
+GMM,test,0.064,1.9309,173.3774

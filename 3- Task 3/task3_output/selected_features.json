@@ -1,0 +1,46 @@
+{
+ "selected_features": [
+  "Recency",
+  "Frequency",
+  "Monetary",
+  "ReturnRate",
+  "Tenure",
+  "DistinctProducts"
+ ],
+ "candidate_features": [
+  "Recency",
+  "Frequency",
+  "PurchaseDays",
+  "ActiveMonths",
+  "Monetary",
+  "AvgOrderValue",
+  "TotalQuantity",
+  "DistinctProducts",
+  "Tenure",
+  "ReturnRate"
+ ],
+ "dropped_features": {
+  "TotalQuantity": "correlated with Monetary (rho = 0.945)",
+  "ActiveMonths": "correlated with Frequency (rho = 0.974)",
+  "PurchaseDays": "correlated with Frequency (rho = 0.990)",
+  "AvgOrderValue": "VIF = 53.02"
+ },
+ "final_vif": {
+  "Recency": 2.58,
+  "Frequency": 5.26,
+  "Monetary": 4.47,
+  "ReturnRate": 1.03,
+  "Tenure": 2.06,
+  "DistinctProducts": 2.37
+ },
+ "settings": {
+  "core_features": [
+   "Recency",
+   "Frequency",
+   "Monetary"
+  ],
+  "corr_method": "spearman",
+  "corr_threshold": 0.85,
+  "vif_threshold": 5.0
+ }
+}

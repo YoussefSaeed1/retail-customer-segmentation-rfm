@@ -1,0 +1,19 @@
+{
+ "features": [
+  "Recency",
+  "Frequency",
+  "Monetary",
+  "ReturnRate",
+  "Tenure",
+  "DistinctProducts"
+ ],
+ "log_features": [
+  "Frequency",
+  "Monetary",
+  "ReturnRate",
+  "DistinctProducts"
+ ],
+ "k": 4,
+ "seed": 42,
+ "cluster_numbering": "0 = lowest to 3 = highest median Monetary (training customers)"
+}
