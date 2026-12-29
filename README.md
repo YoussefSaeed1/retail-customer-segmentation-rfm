@@ -4,6 +4,8 @@ Which customers should a retailer protect, develop or win back first?
 
 Loyal high-value customers are **38.5% of the training customers and 85.9% of their net spend**.
 
+**[Try the live app](https://customer-segment-finder.vercel.app)**: move one customer across the segments, segment an invoice file in your browser, or ask questions about the results. [App code](https://github.com/YoussefSaeed1/customer-segment-finder).
+
 ![Share of customers and net spend by segment](report/segment_value.png)
 
 ## Segments (K-Means, k = 4, 4,672 training customers)
