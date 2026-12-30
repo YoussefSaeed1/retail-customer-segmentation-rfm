@@ -13,7 +13,7 @@ Loyal high-value customers are **38.5% of the training customers and 85.9% of th
 | Segment | Customers | Net spend | Median days since last purchase | Median invoices | Median spend | Action |
 |---|---|---|---|---|---|---|
 | Loyal high-value | 38.5% | 85.9% | 37 | 8 | £2,809 | Protect |
-| New | 29.8% | 7.8% | 58 | 2 | £509 | Win the next order |
+| New | 29.8% | 7.8% | 58 | 2 | £509 | Second-purchase offer, or product recommendations for repeat buyers |
 | Lapsed | 29.1% | 5.5% | 443 | 1 | £334 | Low-cost win-back |
 | High-return | 2.5% | 0.9% | 275 | 3 | £442 | Find out why goods come back |
 
@@ -31,18 +31,18 @@ The choice does not depend on the test customers or on one split: K-Means also h
 
 ## Do the segments hold up later?
 
-The segments were built again on the data before 10 June 2011, then compared with what the same customers bought in the next six months.
+The customers were split 80/20 again and the segments rebuilt on the data before 10 June 2011 only, then compared with what the same customers bought in the next six months.
 
 | Segment | Test customers | Bought again | Share of later net spend |
 |---|---|---|---|
-| Loyal high-value | 375 | 76.8% | 85.7% |
-| New | 332 | 46.1% | 10.9% |
-| High-return | 25 | 28.0% | 0.7% |
-| Lapsed | 239 | 24.3% | 2.7% |
+| Loyal high-value | 387 | 75.2% | 84.0% |
+| New | 358 | 42.5% | 12.2% |
+| High-return | 16 | 37.5% | 0.3% |
+| Lapsed | 225 | 29.3% | 3.5% |
 
-The feature selection, repeated on the earlier data alone, gives the same six features.
+With only 16 test customers, the high-return share is a rough estimate. The feature selection, repeated on the earlier data alone, gives the same six features.
 
-A simple RFM score is linked even more strongly to buying again (Cramér's V 0.505 against 0.426). The score is enough to rank customers; the segments describe what kind of customer each one is.
+A simple RFM score is linked even more strongly to buying again (Cramér's V 0.494 against 0.382). The score is enough to rank customers; the segments describe what kind of customer each one is.
 
 ## Method
 
