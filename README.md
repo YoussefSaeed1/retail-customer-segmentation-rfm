@@ -40,9 +40,9 @@ The customers were split 80/20 again and the segments rebuilt on the data before
 | High-return | 16 | 37.5% | 0.3% |
 | Lapsed | 225 | 29.3% | 3.5% |
 
-With only 16 test customers, the high-return share is a rough estimate. The feature selection, repeated on the earlier data alone, gives the same six features.
+With only 16 test customers, the high-return share is a rough estimate. The features and the log transformations were chosen on the earlier data alone, and are the same as on the full period.
 
-A simple RFM score is linked even more strongly to buying again (Cramér's V 0.494 against 0.382). The score is enough to rank customers; the segments describe what kind of customer each one is.
+A simple RFM score is linked even more strongly to buying again (Cramér's V 0.494 against 0.382). This is an association, not a test of predictive accuracy. The segments describe what kind of customer each one is.
 
 ## Method
 
